@@ -30,16 +30,12 @@ Athesia is a conceptual adaptive intelligence framework for high-integrity, self
 
 The framework enforces state bounds in a viable safe region Ω using Lyapunov-style stability:
 
-- Energy function example: V(x) = ||x - x^*||²  
-- Conceptual condition: \dot{V}(x) ≤ -α ||x - x^*||² + β ||ξ||² (α > 0 ideal)
-
+- Energy function example: 
 Self-healing via abstract recovery budget:  
-B(t) = ∫₀ᵗ [R(s) - D(s)] ds  
-(R(s) ≥ 0 recovery inflow, D(s) ≥ 0 damage/stress accumulation)
+recovery inflow, damage/stress accumulation)
 
 Authority gating:  
-g(B) = 1 / (1 + exp(-β B))  
-u(t) = g(B(t)) · u_base(t)  (gates baseline control signal)
+ (gates baseline control signal)
 
 This enables automatic throttling during cumulative stress, preventing drift or violations while preserving structural safety even without active AI components.
 
